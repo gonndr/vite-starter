@@ -1,0 +1,74 @@
+@use 'palette';
+@use 'variables';
+@use 'theme/light';
+@use 'theme/dark';
+
+@layer reset, base;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  :where(body, h1, h2, h3, h4, h5, h6, p, figure, blockquote) {
+    margin: 0;
+  }
+
+  :where(button, input, select, textarea) {
+    font: inherit;
+    color: inherit;
+  }
+
+  :where(img, video) {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    font-weight: var(--weight-normal);
+    line-height: var(--leading-normal);
+  }
+
+  #root {
+    isolation: isolate;
+    min-block-size: 100dvh;
+  }
+
+  :where(h1) {
+    font-size: var(--text-heading-xl);
+  }
+
+  :where(h2) {
+    font-size: var(--text-heading-lg);
+  }
+
+  :where(h3) {
+    font-size: var(--text-heading-md);
+  }
+
+  :where(h1, h2, h3, h4, h5, h6) {
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-tight);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  :where(code, pre, kbd, samp) {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: var(--focus-width) solid var(--ring);
+    outline-offset: var(--focus-offset);
+  }
+}

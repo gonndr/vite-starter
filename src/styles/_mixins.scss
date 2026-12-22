@@ -1,0 +1,14 @@
+@forward 'breakpoints';
+
+@mixin page-container {
+  inline-size: 100%;
+  max-inline-size: calc(var(--container-max-width) + 2 * var(--page-gutter));
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+
+@mixin container-min($width) {
+  @container (min-width: #{$width}) {
+    @content;
+  }
+}

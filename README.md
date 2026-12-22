@@ -6,7 +6,7 @@ This template provides a minimal setup to get React and Vitest working in Vite.
 - Vite
 - TS, React
 - Vitest, React Testing Library
-- MUI Joy, SASS
+- Base UI, SCSS Modules
 
 ## Linting
 
