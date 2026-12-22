@@ -1,9 +1,18 @@
 # React + TypeScript + Vite
 
-This template provides a minimal setup to get React and Jest working in Vite. 
+This template provides a minimal setup to get React and Vitest working in Vite.
 
 ## Tech Stack
 - Vite
 - TS, React
-- Jest, React Testing Library
+- Vitest, React Testing Library
 - MUI Joy, SASS
+
+## Linting
+
+Run `npm run lint` to check the project with Oxlint. In VS Code, install the
+recommended Oxc extension for inline diagnostics and fixes on save.
+
+## Testing
+
+Run `npm test` once or `npm run test:watch` to rerun tests as files change.

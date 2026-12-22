@@ -44,7 +44,7 @@ function App() {
       </Box>
       <Box sx={{ width: '100%' }}>
         <Typography color="primary" sx={{ fontSize: 'lg', fontWeight: 'lg' }}>
-          Vite + React + MUI Joy + Jest
+          Vite + React + MUI Joy + Vitest
         </Typography>
         <Typography level="h1" sx={{ fontWeight: 'xl' }}>
           A simple template to help get you get started with Vite and React.

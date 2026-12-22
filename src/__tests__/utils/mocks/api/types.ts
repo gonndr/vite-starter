@@ -1,3 +1,5 @@
+import type { MockedFunction } from 'vitest';
+
 export type ApiRequest<D = unknown> = {
   url?: string;
   method?: string;
@@ -23,4 +25,4 @@ export type ApiClient = (config: ApiRequest) => Promise<ApiResponse | ApiError>;
 
 export type MockedCall = ApiRequest;
 
-export type MockedApi<Api extends ApiClient> = jest.MockedFunction<Api>;
+export type MockedApi<Api extends ApiClient> = MockedFunction<Api>;

@@ -1,3 +1,4 @@
+import { expect, vi } from 'vitest';
 import axios from 'axios';
 import { mockResponseError } from './helpers';
 import Interception from './Interception';
@@ -10,7 +11,7 @@ class ApiMock<Api extends ApiClient> {
   private interceptions: Interception[];
 
   constructor(api: Api, { interceptions = [] }: Params = {}) {
-    this.mockedApi = jest.mocked<Api>(api);
+    this.mockedApi = vi.mocked(api);
     this.interceptions = interceptions;
   }
 

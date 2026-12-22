@@ -6,7 +6,9 @@ import mockMatchMedia from './mocks/mockMatchMedia';
 
 const renderApp = () => {
   mockMatchMedia();
+  mockedApi.reset();
   mockedApi.addInterceptions([mockGetConfig()]);
+  mockedApi.start();
   return render(<AppWrapper />);
 };
 
